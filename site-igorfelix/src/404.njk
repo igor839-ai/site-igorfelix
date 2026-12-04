@@ -1,27 +1,39 @@
 ---
-layout: layouts/base.njk
+layout: layouts/campanha.njk
 permalink: /404.html
 eleventyExcludeFromCollections: true
 title: "Página não encontrada"
-description: "A página que você procurou não existe ou mudou de endereço."
+titleFull: "Página não encontrada | Igor Felix Advogados"
+description: "A página que você procurou não existe mais."
 noindex: true
-headerSolid: true
-wa: "Olá! Vim pelo site e não encontrei a página que procurava."
+ogimage: "og-image-home.jpg"
+wa: "Olá! Vim pelo site e preciso de um advogado para a minha aposentadoria."
 ---
-<section class="page-404">
-  <div class="container">
-    <span class="eyebrow">Erro 404</span>
-    <h1>Esta página não existe ou mudou de endereço.</h1>
-    <p>O site foi reorganizado em duas áreas, análise do CNIS e revisão de aposentadoria. Escolha abaixo o assunto ou fale com a gente pelo WhatsApp.</p>
-    <div class="cards four" style="margin-bottom:2rem">
-      <a class="card" href="/"><div class="c-ic">{% icon "list" %}</div><h3>Análise do CNIS</h3><p>O que está errado ou faltando no CNIS antes do pedido.</p><span class="link-arrow">Abrir {% icon "arrow" %}</span></a>
-      <a class="card" href="/aposentadoria-negada"><div class="c-ic">{% icon "docX" %}</div><h3>Aposentadoria negada</h3><p>Exigência, recurso, novo pedido ou ação judicial.</p><span class="link-arrow">Abrir {% icon "arrow" %}</span></a>
-      <a class="card" href="/revisao/aposentadoria"><div class="c-ic">{% icon "calc" %}</div><h3>Revisão de aposentadoria</h3><p>Para quem já é aposentado e quer conferir o valor.</p><span class="link-arrow">Abrir {% icon "arrow" %}</span></a>
-      <a class="card" href="/blog/"><div class="c-ic">{% icon "doc" %}</div><h3>Blog</h3><p>Artigos sobre aposentadoria e revisão.</p><span class="link-arrow">Abrir {% icon "arrow" %}</span></a>
+{#- Página de erro para endereços que não existem. Os endereços das páginas antigas redirecionam para a home (static/_redirects). -#}
+{%- set waHref = wa | waLink %}
+<main id="conteudo">
+
+<section class="hero hero-photo camp-hero">
+  <div class="hero-bg"></div>
+  <div class="hero-veil"></div>
+  <div class="container hero-wrap">
+    <div class="camp-top">
+      <img class="camp-logo" src="/assets/logo-topo.png" alt="Igor Felix Advogados Associados" width="244" height="64">
+      <a class="nav-cta" href="{{ waHref }}" target="_blank" rel="noopener">{% waIcon %}<span>WhatsApp</span></a>
     </div>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="{{ wa | waLink }}" target="_blank" rel="noopener">{% waIcon %}Falar no WhatsApp</a>
-      <a class="btn btn-outline" href="/">Ir para a página inicial</a>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1>Esta página <em>não existe mais.</em></h1>
+        <p class="lead">Fale com o Dr. Igor pelo WhatsApp ou vá para a página inicial.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="{{ waHref }}" target="_blank" rel="noopener">{% waIcon %}Falar com o advogado no WhatsApp</a>
+          <a class="btn btn-glass" href="/">Ir para a página inicial</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+
+</main>
+
+<footer class="camp-footer"><div class="container">Igor Felix Advogados · OAB/SP 321.638 · Pinheiros, São Paulo (SP)</div></footer>
