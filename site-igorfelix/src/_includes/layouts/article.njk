@@ -147,7 +147,7 @@
     <p>Fale com a nossa equipe pelo WhatsApp. Conferimos a carta de concessão e o CNIS e dizemos se a revisão vale a pena.</p>
     {% endif %}
     <a class="btn btn-gold" href="{{ waMsg | waLink }}" target="_blank" rel="noopener">{% waIcon %}Falar no WhatsApp</a>
-    <p class="cta-links"><a href="{{ '/#analise' if isAposentadoria else '/revisao/aposentadoria' }}">{{ "Ver a análise do CNIS" if isAposentadoria else "Ver a área de revisão de aposentadoria" }}</a></p>
+    <p class="cta-links"><a href="{{ '/' if isAposentadoria else '/revisao/aposentadoria' }}">{{ "Ver a análise do CNIS" if isAposentadoria else "Ver a área de revisão de aposentadoria" }}</a></p>
   </div>
 </section>
 </main>
