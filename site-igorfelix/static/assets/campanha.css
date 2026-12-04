@@ -1,0 +1,111 @@
+/* Igor Felix Advogados | página da campanha de Pesquisa (/advogado-aposentadoria). Complementa o site.css. */
+
+/* ===== Topo ===== */
+.camp-hero .hero-wrap{padding:1rem 0 4.6rem}
+.camp-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:clamp(1.6rem,4.5vw,3.6rem)}
+.camp-logo{display:block;height:60px;width:auto}
+.camp-hero .hero-grid{grid-template-columns:1.2fr .8fr}
+.camp-hero .hero-copy{max-width:690px}
+
+/* ===== Cartão animado (antes e depois do advogado, ciclo de 10 s) ===== */
+.camp-swap{display:grid}
+.camp-swap>*{grid-area:1/1}
+.camp-v{justify-items:end}
+.camp-state{position:relative;display:flex;align-items:center;min-height:22px;margin-bottom:.75rem}
+.camp-pill{justify-self:start;padding:.25rem .56rem;border-radius:999px;background:#EEF0F3;color:#5A6270;font-size:.59rem;font-weight:800;letter-spacing:.06em;line-height:1.3;text-transform:uppercase;white-space:nowrap}
+.camp-pill.is-ok{background:rgba(31,138,84,.12);color:var(--ok)}
+.camp-stamp{position:absolute;right:2px;top:-5px;padding:.32rem .7rem;border-radius:8px;border:2.5px solid var(--ok);background:rgba(255,255,255,.9);color:var(--ok);font-family:var(--f-head);font-size:.75rem;font-weight:800;letter-spacing:.08em;line-height:1;text-transform:uppercase;transform:rotate(-12deg);box-shadow:inset 0 0 0 1.5px rgba(31,138,84,.14);opacity:0}
+.ddoc .dd-rows li .v.camp-ok{display:inline-flex;align-items:center;gap:4px;color:var(--ok)}
+.ddoc .camp-ico{width:11px;height:11px;stroke-width:3.2}
+.camp-flag{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;padding:.56rem .75rem;border-radius:10px;background:#F6F8FB;border:1px solid #E4E7EC;opacity:0}
+.camp-flag img{flex-shrink:0;width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.camp-flag-txt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.camp-flag-txt b{font-size:.75rem;color:var(--navy)}
+.camp-flag-txt>span{font-size:.63rem;color:var(--ink-soft)}
+.camp-flag-txt>.camp-track{display:block;height:5px;margin-top:.4rem;overflow:hidden;border-radius:99px;background:#E4E7EC}
+.camp-bar{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,#E4C784,var(--gold))}
+.camp-flag-ic{flex-shrink:0;width:26px;height:26px}
+.camp-hour,.camp-check{width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+.camp-hour{background:rgba(203,165,92,.16);color:var(--gold-dark)}
+.camp-check{background:var(--ok);color:#fff;opacity:0}
+.camp-hour .ico,.camp-check .ico{width:14px;height:14px}
+.camp-check .ico{stroke-width:3}
+.camp-i1,.camp-i2,.camp-i3,.camp-i4{opacity:0}
+
+.camp-r1{animation:campR1 10s ease-in-out infinite}.camp-r2{animation:campR2 10s ease-in-out infinite}.camp-r3{animation:campR3 10s ease-in-out infinite}
+@keyframes campR1{0%,27%{background:rgba(216,64,47,.045);border-color:rgba(216,64,47,.35);box-shadow:none}30%{background:rgba(203,165,92,.2);border-color:#CBA55C;box-shadow:0 0 0 3px rgba(203,165,92,.35)}34%,86%{background:rgba(31,138,84,.07);border-color:rgba(31,138,84,.45);box-shadow:none}91%,100%{background:rgba(216,64,47,.045);border-color:rgba(216,64,47,.35);box-shadow:none}}
+@keyframes campR2{0%,36%{background:rgba(203,165,92,.08);border-color:rgba(203,165,92,.55);box-shadow:none}39%{background:rgba(203,165,92,.2);border-color:#CBA55C;box-shadow:0 0 0 3px rgba(203,165,92,.35)}43%,86%{background:rgba(31,138,84,.07);border-color:rgba(31,138,84,.45);box-shadow:none}91%,100%{background:rgba(203,165,92,.08);border-color:rgba(203,165,92,.55);box-shadow:none}}
+@keyframes campR3{0%,45%{background:rgba(203,165,92,.08);border-color:rgba(203,165,92,.55);box-shadow:none}48%{background:rgba(203,165,92,.2);border-color:#CBA55C;box-shadow:0 0 0 3px rgba(203,165,92,.35)}52%,86%{background:rgba(31,138,84,.07);border-color:rgba(31,138,84,.45);box-shadow:none}91%,100%{background:rgba(203,165,92,.08);border-color:rgba(203,165,92,.55);box-shadow:none}}
+.camp-o1{animation:campO1 10s ease-in-out infinite}.camp-i1{animation:campI1 10s ease-in-out infinite}
+.camp-o2{animation:campO2 10s ease-in-out infinite}.camp-i2{animation:campI2 10s ease-in-out infinite}
+.camp-o3{animation:campO3 10s ease-in-out infinite}.camp-i3{animation:campI3 10s ease-in-out infinite}
+.camp-o4{animation:campO4 10s ease-in-out infinite}.camp-i4{animation:campI4 10s ease-in-out infinite}
+@keyframes campO1{0%,28%{opacity:1;transform:none}32%,86%{opacity:0;transform:translateY(-6px)}91%,100%{opacity:1;transform:none}}
+@keyframes campI1{0%,28%{opacity:0;transform:translateY(6px)}32%,86%{opacity:1;transform:none}91%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes campO2{0%,37%{opacity:1;transform:none}41%,86%{opacity:0;transform:translateY(-6px)}91%,100%{opacity:1;transform:none}}
+@keyframes campI2{0%,37%{opacity:0;transform:translateY(6px)}41%,86%{opacity:1;transform:none}91%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes campO3{0%,46%{opacity:1;transform:none}50%,86%{opacity:0;transform:translateY(-6px)}91%,100%{opacity:1;transform:none}}
+@keyframes campI3{0%,46%{opacity:0;transform:translateY(6px)}50%,86%{opacity:1;transform:none}91%,100%{opacity:0;transform:translateY(6px)}}
+@keyframes campO4{0%,49%{opacity:1}53%,86%{opacity:0}91%,100%{opacity:1}}
+@keyframes campI4{0%,49%{opacity:0}53%,86%{opacity:1}91%,100%{opacity:0}}
+.camp-flag{animation:campFlag 10s ease-in-out infinite}
+@keyframes campFlag{0%,12%{opacity:0;transform:translateY(8px)}17%,86%{opacity:1;transform:none}91%,100%{opacity:0;transform:translateY(8px)}}
+.camp-bar{animation:campBar 10s linear infinite}
+@keyframes campBar{0%,19%{width:0}49%,86%{width:100%}90%,100%{width:0}}
+.camp-hour{animation:campHour 10s ease-in-out infinite}
+@keyframes campHour{0%,19%{opacity:1;transform:rotate(0deg)}34%{transform:rotate(180deg)}48%{opacity:1;transform:rotate(360deg)}51%,100%{opacity:0;transform:rotate(360deg)}}
+.camp-check{animation:campCheck 10s ease-in-out infinite}
+@keyframes campCheck{0%,49%{opacity:0;transform:scale(.4)}53%,86%{opacity:1;transform:scale(1)}91%,100%{opacity:0;transform:scale(.4)}}
+.camp-stamp{animation:campStamp 10s ease-in-out infinite}
+@keyframes campStamp{0%,53%{opacity:0;transform:rotate(-12deg) scale(1.6)}57%{opacity:.96;transform:rotate(-12deg) scale(.9)}60%{transform:rotate(-12deg) scale(1.04)}63%,84%{opacity:.96;transform:rotate(-12deg) scale(1)}88%,100%{opacity:0;transform:rotate(-12deg) scale(1)}}
+
+/* ===== Atendemos quem ===== */
+.camp-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.camp-card{display:flex;flex-direction:column;gap:.9rem;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.25rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+.camp-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(203,165,92,.6)}
+.camp-card .c-ic{flex-shrink:0;width:48px;height:48px;border-radius:13px;background:var(--gold-soft);display:grid;place-items:center;color:var(--gold-dark)}
+.camp-card h3{font-size:1.08rem;line-height:1.3;margin-bottom:.35rem}
+.camp-card p{font-size:.88rem;line-height:1.55;color:var(--ink-soft)}
+.camp-card-cta{background:var(--navy);border-color:rgba(203,165,92,.45)}
+.camp-card-cta .c-ic{background:rgba(203,165,92,.2);color:var(--gold-l)}
+.camp-card-cta .c-ic .wa-ico{width:23px;height:23px}
+.camp-card-cta h3{color:#F7F5F0}
+.camp-card-cta p{color:rgba(247,245,240,.8)}
+.camp-card-cta .link-arrow{margin-top:.6rem;color:var(--gold-l)}
+
+/* ===== Como funciona ===== */
+.camp-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.camp-step{display:flex;align-items:flex-start;gap:1rem;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.25rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+.camp-step:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(203,165,92,.6)}
+.camp-num{flex-shrink:0;width:44px;height:44px;border-radius:12px;background:var(--gold-soft);display:grid;place-items:center;color:var(--gold-dark);font-family:var(--f-head);font-size:1.1rem;font-weight:700}
+.camp-step p{font-size:1rem;line-height:1.55;color:var(--ink)}
+.camp-online{display:flex;align-items:flex-start;gap:.75rem;margin-top:1.4rem;font-size:1rem;color:var(--ink)}
+.camp-online .ico{width:22px;height:22px;color:var(--gold-dark);margin-top:.1rem}
+.camp-btn{margin-top:1.6rem}
+
+/* ===== Dúvidas frequentes (abre e fecha sem script) ===== */
+.camp-faq{border:1px solid var(--line);border-radius:14px;background:var(--white);margin-bottom:.85rem;overflow:hidden;transition:box-shadow .3s}
+.camp-faq[open]{box-shadow:var(--shadow)}
+.camp-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 1.4rem;cursor:pointer;font-family:var(--f-head);font-size:1rem;font-weight:600;line-height:1.4;color:var(--navy)}
+.camp-faq summary::-webkit-details-marker{display:none}
+.camp-faq .icon{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold-dark);transition:transform .35s,background .35s}
+.camp-faq .icon .ico{width:13px;height:13px;stroke-width:2.6}
+.camp-faq[open] .icon{transform:rotate(45deg);background:var(--gold);color:#fff}
+.camp-faq p{padding:0 1.4rem 1.3rem;font-size:.96rem;color:var(--ink-soft)}
+
+/* ===== Rodapé ===== */
+.camp-footer{padding:1.4rem 0 6.5rem;text-align:center;font-size:.82rem}
+
+/* ===== Responsivo ===== */
+@media (max-width:1000px){
+  .camp-hero .hero-grid{grid-template-columns:1fr}
+  .camp-cards{grid-template-columns:1fr 1fr}
+  .camp-steps{grid-template-columns:1fr}}
+@media (max-width:700px){
+  .camp-hero .hero-wrap{padding:.7rem 0 2.6rem}
+  .camp-logo{height:44px}
+  .camp .btn{padding-left:.9rem;padding-right:.9rem;gap:.55rem}
+  .camp-cards{grid-template-columns:1fr}
+  .camp-card{flex-direction:row;align-items:flex-start;padding:1.2rem 1.1rem}}
+@media (prefers-reduced-motion:reduce){
+  .camp-r1,.camp-r2,.camp-r3,.camp-o1,.camp-i1,.camp-o2,.camp-i2,.camp-o3,.camp-i3,.camp-o4,.camp-i4,.camp-flag,.camp-bar,.camp-hour,.camp-check,.camp-stamp{animation:none}}
